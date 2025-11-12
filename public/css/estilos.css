@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'Pixel';
+    src: url(../fonts/Jersey10-Regular.ttf);
+}
+
+
+#logo{
+    font-family: 'Pixel',sans-serif;
+    color: yellow;
+    font-size: 3rem;
+    word-spacing: 2rem;
+}
+
+h1{
+    font-family: 'Pixel',sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    color: rgb(105, 150, 55);
+}
+h2{
+    font-family: 'Pixel',sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    color: rgb(11, 66, 9);
+}
+aside {
+  width: 40%;
+  padding-left: 0.5rem;
+  margin-left: 0.5rem;
+  float: right;
+  box-shadow: inset 5px 0 5px -5px #4f7e29;
+  font-style: italic;
+  color: #77a345;
+}
+
+legend {
+  background-color: rgb(205, 223, 163);
+  color: white;
+  padding: 3px 6px;
+}
